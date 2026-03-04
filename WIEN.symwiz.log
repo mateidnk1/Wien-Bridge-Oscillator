@@ -1,0 +1,10 @@
+STATUS: PSpice Model Import Wizard for "Capture" (17.2.0.d001)
+STATUS:  
+   INFO: OLB driven flow
+   INFO: Input File: C:\USERS\SKYPV\DESKTOP\ETTI\WIEN.DSN
+   INFO: Symbol Name: @WIEN.SCHEMATIC1(sch_1):INS98@BREAKOUT.QbreakP.Normal(chips)
+   INFO: Implementation type already exists on symbol "@WIEN.SCHEMATIC1(sch_1):INS98@BREAKOUT.QbreakP.Normal(chips)".
+   INFO: Implementation already exists on symbol "@WIEN.SCHEMATIC1(sch_1):INS98@BREAKOUT.QbreakP.Normal(chips)".
+   INFO: Implementation type already exists on symbol "@WIEN.SCHEMATIC1(sch_1):INS98@BREAKOUT.QbreakP.Normal(chips)".
+   INFO: Implementation already exists on symbol "@WIEN.SCHEMATIC1(sch_1):INS98@BREAKOUT.QbreakP.Normal(chips)".
+STATUS: 0 Error messages, 0 Warning messages
